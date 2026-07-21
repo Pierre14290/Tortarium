@@ -31,7 +31,7 @@ import DeuxPommesTroisPains from './pages/Outils/Jeux/2Pommes3Pains';
 
 function App() {
   return (
-    <Router>
+    <Router basename="/Tortarium">
       <div className="min-h-screen bg-slate-900 text-slate-100">
         <Navbar />
         <main>
